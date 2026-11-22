@@ -1,0 +1,11 @@
+// cl-graph-edge-density-num-stage-23: Test Suite
+import "../edg_dn_23.zk"
+
+fn test_run():
+    res := edge_density_num_23(15)
+    if res != 690: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-edge-density-num-stage-23!")

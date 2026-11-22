@@ -1,0 +1,11 @@
+// cl-hw-mux4-stage-41: Test Suite
+import "../mux4_41.zk"
+
+fn test_run():
+    res := mux4_eval_41(10, 20, 30, 40, 2)
+    if res != 30: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hw-mux4-stage-41!")

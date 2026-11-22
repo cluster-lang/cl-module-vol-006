@@ -1,0 +1,6 @@
+// cl-gfx-gradient-dot2d-stage-90: 2D Perlin Gradient Dot Product Stage 90
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn perlin_grad_dot2d_90(gx: float, gy: float, dx: float, dy: float) -> float:
+    return (gx*dx + gy*dy) * 90.0

@@ -1,0 +1,13 @@
+// cl-gfx-voronoi-f1-dist-stage-11: Test Suite
+import "../vor_f1_11.zk"
+
+fn test_run():
+    res := voronoi_f1_dist_sq_11(3.0, 4.0)
+    diff := res - 275.0000
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.005: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-gfx-voronoi-f1-dist-stage-11!")

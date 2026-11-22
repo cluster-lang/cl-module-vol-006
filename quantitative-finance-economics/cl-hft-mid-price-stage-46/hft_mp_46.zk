@@ -1,0 +1,6 @@
+// cl-hft-mid-price-stage-46: Top-of-Book Mid Price Calculation Stage 46
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn mid_price_46(bid: float, ask: float) -> float:
+    return 0.5 * (bid + ask) * 46.0

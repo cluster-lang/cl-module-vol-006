@@ -1,0 +1,11 @@
+// cl-graph-bipartite-hopcroft-stage-64: Test Suite
+import "../hk_pth_64.zk"
+
+fn test_run():
+    res := hopcroft_len_64(12)
+    if res != 140: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-bipartite-hopcroft-stage-64!")

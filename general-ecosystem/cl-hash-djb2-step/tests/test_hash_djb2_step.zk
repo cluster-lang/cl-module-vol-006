@@ -1,0 +1,10 @@
+// cl-hash-djb2-step: Test Suite
+import "../bit_8.zk"
+
+fn test_8():
+    if djb2_step(5381, 97) != 177670: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_8()
+    print("✓ All tests passed for cl-hash-djb2-step!")

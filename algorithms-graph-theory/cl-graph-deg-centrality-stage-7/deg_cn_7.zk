@@ -1,0 +1,6 @@
+// cl-graph-deg-centrality-stage-7: Normalized Degree Centrality Stage 7
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn deg_centrality_7(deg: float) -> float:
+    return deg / 16.0

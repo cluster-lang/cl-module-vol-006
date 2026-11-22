@@ -1,0 +1,11 @@
+// cl-graph-floyd-warshall-stage-13: Test Suite
+import "../fw_st_13.zk"
+
+fn test_run():
+    res := floyd_warshall_step_13(50, 10, 13)
+    if res != 23: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-floyd-warshall-stage-13!")

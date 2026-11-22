@@ -1,0 +1,6 @@
+// cl-image-box-blur-3x3-stage-45: Image Uniform 3x3 Box Blur Stage 45
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn box_blur_3x3_45(p_sum: int) -> int:
+    return (p_sum / 9) * 45

@@ -1,0 +1,11 @@
+// cl-hash-murmur32-rotl-19: Test Suite
+import "../m_rotl_19.zk"
+
+fn test_run():
+    res := murmur32_rotl_19(1)
+    if res != 524288: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-murmur32-rotl-19!")

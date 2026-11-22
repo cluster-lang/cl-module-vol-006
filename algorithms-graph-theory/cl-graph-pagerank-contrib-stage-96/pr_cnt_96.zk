@@ -1,0 +1,7 @@
+// cl-graph-pagerank-contrib-stage-96: PageRank In-Link Contribution Stage 96
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn pagerank_contrib_96(pr_u: float, out_degree: float) -> float:
+    if out_degree <= 0.001: return 0.0
+    return (0.85 * pr_u / out_degree) * 96.0

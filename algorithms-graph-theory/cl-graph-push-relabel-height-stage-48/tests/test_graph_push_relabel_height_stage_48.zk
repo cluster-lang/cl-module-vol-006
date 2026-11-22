@@ -1,0 +1,11 @@
+// cl-graph-push-relabel-height-stage-48: Test Suite
+import "../pr_hgt_48.zk"
+
+fn test_run():
+    res := relabel_height_48(5)
+    if res != 53: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-push-relabel-height-stage-48!")

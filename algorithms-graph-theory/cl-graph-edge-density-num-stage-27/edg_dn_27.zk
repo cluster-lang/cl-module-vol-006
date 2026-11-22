@@ -1,0 +1,6 @@
+// cl-graph-edge-density-num-stage-27: Graph Edge Density Numerator 2E Stage 27
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn edge_density_num_27(num_edges: int) -> int:
+    return 2 * num_edges * 27

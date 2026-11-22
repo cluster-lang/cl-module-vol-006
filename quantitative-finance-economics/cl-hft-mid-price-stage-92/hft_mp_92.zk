@@ -1,0 +1,6 @@
+// cl-hft-mid-price-stage-92: Top-of-Book Mid Price Calculation Stage 92
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn mid_price_92(bid: float, ask: float) -> float:
+    return 0.5 * (bid + ask) * 92.0

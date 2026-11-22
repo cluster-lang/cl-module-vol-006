@@ -1,0 +1,6 @@
+// cl-graph-kruskal-rank-compare-stage-62: Kruskal Union-Find Rank Delta Stage 62
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn kruskal_rank_delta_62(rank_u: int, rank_v: int) -> int:
+    return (rank_u - rank_v) * 62

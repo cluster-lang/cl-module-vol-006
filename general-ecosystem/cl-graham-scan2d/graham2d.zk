@@ -1,0 +1,6 @@
+// cl-graham-scan2d: Graham Scan 2D Convex Hull Builder
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn graham_turn(p1x: int, p1y: int, p2x: int, p2y: int, p3x: int, p3y: int) -> int:
+    return ((p2x - p1x) * (p3y - p1y)) - ((p2y - p1y) * (p3x - p1x))

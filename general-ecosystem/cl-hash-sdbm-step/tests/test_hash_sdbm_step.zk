@@ -1,0 +1,10 @@
+// cl-hash-sdbm-step: Test Suite
+import "../bit_9.zk"
+
+fn test_9():
+    if sdbm_step(0, 97) != 97: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_9()
+    print("✓ All tests passed for cl-hash-sdbm-step!")

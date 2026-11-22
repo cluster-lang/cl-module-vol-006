@@ -1,0 +1,8 @@
+// cl-graph-floyd-warshall-stage-38: Floyd-Warshall Metric Stage 38
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn floyd_warshall_step_38(d_ij: int, d_ik: int, d_kj: int) -> int:
+    sum_k := d_ik + d_kj
+    if sum_k < d_ij: return sum_k
+    return d_ij

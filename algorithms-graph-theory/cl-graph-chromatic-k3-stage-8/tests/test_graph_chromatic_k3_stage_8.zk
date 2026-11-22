@@ -1,0 +1,11 @@
+// cl-graph-chromatic-k3-stage-8: Test Suite
+import "../chr_k3_8.zk"
+
+fn test_run():
+    res := chromatic_k3_8(5)
+    if res != 480: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-chromatic-k3-stage-8!")

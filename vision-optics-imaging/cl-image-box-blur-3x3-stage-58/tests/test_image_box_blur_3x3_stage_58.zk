@@ -1,0 +1,11 @@
+// cl-image-box-blur-3x3-stage-58: Test Suite
+import "../img_bx_58.zk"
+
+fn test_run():
+    res := box_blur_3x3_58(90)
+    if res != 580: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-image-box-blur-3x3-stage-58!")

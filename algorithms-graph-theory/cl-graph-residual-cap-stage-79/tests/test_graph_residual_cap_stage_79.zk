@@ -1,0 +1,11 @@
+// cl-graph-residual-cap-stage-79: Test Suite
+import "../res_cp_79.zk"
+
+fn test_run():
+    res := residual_capacity_79(20)
+    if res != 188: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-residual-cap-stage-79!")

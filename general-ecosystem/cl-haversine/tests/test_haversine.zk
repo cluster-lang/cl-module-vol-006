@@ -1,0 +1,12 @@
+// cl-haversine: Test Suite
+import "../haversine.zk"
+
+fn test_hav():
+    if approx_dist_km(0, 0, 1, 0) != 111: sys_exit(1)
+    d := approx_dist_km(40, -74, 51, 0) // NY to London approx
+    if d < 5000 or d > 7000: sys_exit(1)
+    print("test_hav passed: great-circle distance approx verified")
+
+fn main():
+    test_hav()
+    print("✓ All tests passed for cl-haversine!")

@@ -1,0 +1,11 @@
+// cl-graph-edmonds-karp-cap-stage-34: Test Suite
+import "../ek_cap_34.zk"
+
+fn test_run():
+    res := residual_cap_34(100, 40)
+    if res != 2040: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-edmonds-karp-cap-stage-34!")

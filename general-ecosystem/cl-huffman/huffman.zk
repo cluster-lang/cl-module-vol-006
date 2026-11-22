@@ -1,0 +1,27 @@
+// cl-huffman: Huffman Tree Code-Length & Compression Estimator
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn huffman_frequencies(s: string) -> vector[int]:
+    freq: vector[int] := []
+    i := 0
+    while i < 256:
+        freq.push(0)
+        i = i + 1
+
+    i = 0
+    slen := len(s)
+    while i < slen:
+        ch := byte_at(s, i) & 255
+        freq[ch] = freq[ch] + 1
+        i = i + 1
+    return freq
+
+fn huffman_unique_count(freq: vector[int]) -> int:
+    count := 0
+    i := 0
+    while i < 256:
+        if freq[i] > 0:
+            count = count + 1
+        i = i + 1
+    return count

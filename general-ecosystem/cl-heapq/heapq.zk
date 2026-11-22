@@ -1,0 +1,154 @@
+// cl-heapq: Pure Cluster High-Performance Priority Queue & Binary Heap
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+model Heap:
+    data: vector[int]
+    is_min: bool
+
+fn heap_new(is_min: bool) -> Heap:
+    d: vector[int] := []
+    return Heap(d, is_min)
+
+fn heap_min() -> Heap:
+    return heap_new(true)
+
+fn heap_max() -> Heap:
+    return heap_new(false)
+
+fn heap_len(h: Heap) -> int:
+    return h.data.len()
+
+fn heap_is_empty(h: Heap) -> bool:
+    return h.data.len() == 0
+
+fn heap_compare(val1: int, val2: int, is_min: bool) -> bool:
+    if is_min:
+        return val1 < val2
+    return val1 > val2
+
+fn sift_up(&h: Heap, start_pos: int):
+    pos := start_pos
+    while pos > 0:
+        parent_pos := (pos - 1) / 2
+        if heap_compare(h.data[pos], h.data[parent_pos], h.is_min):
+            tmp := h.data[pos]
+            h.data[pos] = h.data[parent_pos]
+            h.data[parent_pos] = tmp
+            pos = parent_pos
+        else:
+            pos = 0
+
+fn sift_down(&h: Heap, start_pos: int):
+    n := h.data.len()
+    pos := start_pos
+    while (pos * 2 + 1) < n:
+        left := pos * 2 + 1
+        right := pos * 2 + 2
+        best := left
+
+        if right < n:
+            if heap_compare(h.data[right], h.data[left], h.is_min):
+                best = right
+
+        if heap_compare(h.data[best], h.data[pos], h.is_min):
+            tmp := h.data[pos]
+            h.data[pos] = h.data[best]
+            h.data[best] = tmp
+            pos = best
+        else:
+            pos = n
+
+fn heappush(&h: Heap, item: int):
+    h.data.push(item)
+    sift_up(h, h.data.len() - 1)
+
+fn heappop(&h: Heap) -> int:
+    if h.data.len() == 0:
+        return 0
+    if h.data.len() == 1:
+        last_idx := h.data.len() - 1
+        val := h.data[last_idx]
+        new_vec: vector[int] := []
+        h.data = new_vec
+        return val
+
+    root_val := h.data[0]
+    last_idx := h.data.len() - 1
+    last_val := h.data[last_idx]
+
+    // Remove last item by rebuilding vector without last element
+    new_data: vector[int] := []
+    i := 0
+    while i < last_idx:
+        new_data.push(h.data[i])
+        i = i + 1
+    h.data = new_data
+
+    h.data[0] = last_val
+    sift_down(h, 0)
+    return root_val
+
+fn heap_peek(h: Heap) -> int:
+    if h.data.len() == 0:
+        return 0
+    return h.data[0]
+
+fn heap_pushpop(&h: Heap, item: int) -> int:
+    if h.data.len() > 0:
+        if heap_compare(h.data[0], item, h.is_min):
+            ret_val := h.data[0]
+            h.data[0] = item
+            sift_down(h, 0)
+            return ret_val
+    return item
+
+fn heap_replace(&h: Heap, item: int) -> int:
+    if h.data.len() == 0:
+        heappush(h, item)
+        return 0
+    ret_val := h.data[0]
+    h.data[0] = item
+    sift_down(h, 0)
+    return ret_val
+
+fn heapify(&h: Heap):
+    n := h.data.len()
+    if n <= 1:
+        return
+    pos := (n / 2) - 1
+    while pos >= 0:
+        sift_down(h, pos)
+        pos = pos - 1
+
+fn heap_nsmallest(h: Heap, count: int) -> vector[int]:
+    // Copy heap
+    temp := heap_min()
+    i := 0
+    while i < h.data.len():
+        temp.data.push(h.data[i])
+        i = i + 1
+    heapify(temp)
+
+    res: vector[int] := []
+    k := 0
+    while k < count and temp.data.len() > 0:
+        res.push(heappop(temp))
+        k = k + 1
+    return res
+
+fn heap_nlargest(h: Heap, count: int) -> vector[int]:
+    // Copy heap
+    temp := heap_max()
+    i := 0
+    while i < h.data.len():
+        temp.data.push(h.data[i])
+        i = i + 1
+    heapify(temp)
+
+    res: vector[int] := []
+    k := 0
+    while k < count and temp.data.len() > 0:
+        res.push(heappop(temp))
+        k = k + 1
+    return res

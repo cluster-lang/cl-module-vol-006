@@ -1,0 +1,11 @@
+// cl-hw-gray-code-step-stage-80: Test Suite
+import "../gray32_80.zk"
+
+fn test_run():
+    res := gray_encode_80(2840)
+    if res != 3732: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hw-gray-code-step-stage-80!")

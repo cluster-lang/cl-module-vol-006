@@ -1,0 +1,15 @@
+// cl-graham-scan2d: Test Suite
+import "../graham2d.zk"
+
+fn test_graham2d():
+    // CCW turn
+    t1 := graham_turn(0, 0, 10, 0, 10, 10)
+    if t1 <= 0: sys_exit(1)
+    // CW turn
+    t2 := graham_turn(0, 0, 10, 10, 10, 0)
+    if t2 >= 0: sys_exit(1)
+    print("test_graham2d passed: Graham scan turn direction verified")
+
+fn main():
+    test_graham2d()
+    print("✓ All tests passed for cl-graham-scan2d!")

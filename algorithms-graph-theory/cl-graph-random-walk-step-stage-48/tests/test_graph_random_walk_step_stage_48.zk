@@ -1,0 +1,13 @@
+// cl-graph-random-walk-step-stage-48: Test Suite
+import "../rw_st_48.zk"
+
+fn test_run():
+    res := random_walk_trans_48(0.5, 0.8)
+    diff := res - 19.2000
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.005: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-random-walk-step-stage-48!")

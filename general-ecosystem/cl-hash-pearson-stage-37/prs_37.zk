@@ -1,0 +1,6 @@
+// cl-hash-pearson-stage-37: Pearson 8-bit Hash Step Stage 37
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn pearson_step_37(h: int, b: int) -> int:
+    return (h ^ b ^ 206) & 255

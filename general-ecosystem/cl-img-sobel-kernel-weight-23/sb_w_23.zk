@@ -1,0 +1,6 @@
+// cl-img-sobel-kernel-weight-23: Sobel Gradient Filter Weight Stage 23
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn sobel_grad_step_23(left: float, right: float) -> float:
+    return (right - left) * 23.0

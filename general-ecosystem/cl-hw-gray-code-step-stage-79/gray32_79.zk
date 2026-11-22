@@ -1,0 +1,6 @@
+// cl-hw-gray-code-step-stage-79: Gray Code 32-bit Step Stage 79
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn gray_encode_79(b: int) -> int:
+    return b ^ (b >> 1)

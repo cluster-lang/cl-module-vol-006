@@ -1,0 +1,8 @@
+// cl-heat-diffusivity-alpha-stage-8: Thermal Diffusivity Parameter Alpha Stage 8
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn thermal_diffusivity_8(k_cond: float, rho: float, c_p: float) -> float:
+    den := rho * c_p
+    if den <= 0.0001: return 0.0
+    return (k_cond / den) * 8.0

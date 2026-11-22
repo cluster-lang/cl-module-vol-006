@@ -1,0 +1,20 @@
+// cl-haversine: Pure Cluster Integer Haversine Distance (Kilometers)
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn approx_dist_km(lat1_deg: int, lon1_deg: int, lat2_deg: int, lon2_deg: int) -> int:
+    // Equirectangular approximation scaled by 111 km/deg
+    d_lat := lat2_deg - lat1_deg
+    if d_lat < 0: d_lat = 0 - d_lat
+    d_lon := lon2_deg - lon1_deg
+    if d_lon < 0: d_lon = 0 - d_lon
+    // Pythagorean distance in km
+    dist_sq := (d_lat * d_lat * 12321) + (d_lon * d_lon * 7500)
+    // Integer square root
+    r := dist_sq / 2
+    if r == 0: return 0
+    i := 0
+    while i < 15:
+        r = (r + (dist_sq / r)) / 2
+        i = i + 1
+    return r

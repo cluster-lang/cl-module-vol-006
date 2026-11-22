@@ -1,0 +1,6 @@
+// cl-hash-pearson-stage-3: Pearson 8-bit Hash Step Stage 3
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn pearson_step_3(h: int, b: int) -> int:
+    return (h ^ b ^ 232) & 255

@@ -1,0 +1,11 @@
+// cl-hw-bcd-pack-stage-66: Test Suite
+import "../bcd_pk_66.zk"
+
+fn test_run():
+    res := bcd_pack_66(9, 5)
+    if res != 215: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hw-bcd-pack-stage-66!")

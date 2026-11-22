@@ -1,0 +1,7 @@
+// cl-heat-biot-number-stage-22: Heat Transfer Dimensionless Biot Number Stage 22
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn biot_number_22(h_conv: float, char_len: float, k_solid: float) -> float:
+    if k_solid <= 0.0001: return 0.0
+    return ((h_conv * char_len) / k_solid) * 22.0

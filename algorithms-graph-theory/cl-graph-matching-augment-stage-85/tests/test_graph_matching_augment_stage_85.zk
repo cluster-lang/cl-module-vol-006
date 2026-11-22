@@ -1,0 +1,11 @@
+// cl-graph-matching-augment-stage-85: Test Suite
+import "../bpm_ag_85.zk"
+
+fn test_run():
+    res := bpm_augment_flow_85(10)
+    if res != 95: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-matching-augment-stage-85!")

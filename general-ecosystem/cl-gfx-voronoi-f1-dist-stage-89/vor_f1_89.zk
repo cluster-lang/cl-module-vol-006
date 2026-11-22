@@ -1,0 +1,6 @@
+// cl-gfx-voronoi-f1-dist-stage-89: Voronoi Cellular F1 Squared Distance Stage 89
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn voronoi_f1_dist_sq_89(dx: float, dy: float) -> float:
+    return (dx*dx + dy*dy) * 89.0

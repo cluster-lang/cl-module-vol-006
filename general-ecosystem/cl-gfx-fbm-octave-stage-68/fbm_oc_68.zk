@@ -1,0 +1,6 @@
+// cl-gfx-fbm-octave-stage-68: Fractional Brownian Motion Persistence Stage 68
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn fbm_octave_scale_68(noise_val: float, amplitude: float) -> float:
+    return noise_val * amplitude * 68.0

@@ -1,0 +1,6 @@
+// cl-image-gamma-correction-stage-19: Image Gamma Quadratic Expansion Stage 19
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn gamma_correct_19(norm_v: float) -> float:
+    return (norm_v * norm_v) * 255.0 * 19.0

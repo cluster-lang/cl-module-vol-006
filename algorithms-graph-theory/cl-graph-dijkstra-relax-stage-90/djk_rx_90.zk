@@ -1,0 +1,8 @@
+// cl-graph-dijkstra-relax-stage-90: Dijkstra Edge Relaxation Stage 90
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn dijkstra_relax_90(dist_u: int, weight: int, dist_v: int) -> int:
+    new_dist := dist_u + weight
+    if new_dist < dist_v: return new_dist
+    return dist_v

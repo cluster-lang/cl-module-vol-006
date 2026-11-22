@@ -1,0 +1,11 @@
+// cl-graph-kruskal-rank-compare-stage-65: Test Suite
+import "../kru_rk_65.zk"
+
+fn test_run():
+    res := kruskal_rank_delta_65(5, 2)
+    if res != 195: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-kruskal-rank-compare-stage-65!")

@@ -1,0 +1,11 @@
+// cl-graph-push-relabel-height-stage-15: Test Suite
+import "../pr_hgt_15.zk"
+
+fn test_run():
+    res := relabel_height_15(5)
+    if res != 20: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-push-relabel-height-stage-15!")

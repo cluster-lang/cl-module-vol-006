@@ -1,0 +1,13 @@
+// cl-heat-diffusivity-alpha-stage-81: Test Suite
+import "../thm_df_81.zk"
+
+fn test_run():
+    res := thermal_diffusivity_81(400.0, 8960.0, 385.0)
+    diff := res - 0.0094
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.005: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-heat-diffusivity-alpha-stage-81!")

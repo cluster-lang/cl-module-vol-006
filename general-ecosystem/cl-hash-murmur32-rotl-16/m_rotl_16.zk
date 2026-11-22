@@ -1,0 +1,8 @@
+// cl-hash-murmur32-rotl-16: MurmurHash3 32-bit Rotate Left by 16 Bits
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn murmur32_rotl_16(k: int) -> int:
+    mask32 := 4294967295
+    v := k & mask32
+    return ((v << 16) | (v >> 16)) & mask32

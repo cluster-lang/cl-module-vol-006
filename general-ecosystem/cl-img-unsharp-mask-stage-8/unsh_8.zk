@@ -1,0 +1,6 @@
+// cl-img-unsharp-mask-stage-8: Unsharp Mask Sharpening Stage 8
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn unsharp_mask_8(orig: float, blur: float) -> float:
+    return orig + (orig - blur) * 0.9000

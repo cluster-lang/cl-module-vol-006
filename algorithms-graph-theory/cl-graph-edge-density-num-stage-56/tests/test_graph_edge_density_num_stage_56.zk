@@ -1,0 +1,11 @@
+// cl-graph-edge-density-num-stage-56: Test Suite
+import "../edg_dn_56.zk"
+
+fn test_run():
+    res := edge_density_num_56(15)
+    if res != 1680: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-edge-density-num-stage-56!")

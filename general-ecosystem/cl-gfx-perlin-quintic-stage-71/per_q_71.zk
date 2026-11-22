@@ -1,0 +1,7 @@
+// cl-gfx-perlin-quintic-stage-71: Perlin Quintic Interpolation Curve Stage 71
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn perlin_quintic_71(t: float) -> float:
+    t3 := t * t * t
+    return (t3 * (t * (t * 6.0 - 15.0) + 10.0)) * 71.0

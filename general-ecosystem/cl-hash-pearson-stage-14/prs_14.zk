@@ -1,0 +1,6 @@
+// cl-hash-pearson-stage-14: Pearson 8-bit Hash Step Stage 14
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn pearson_step_14(h: int, b: int) -> int:
+    return (h ^ b ^ 201) & 255

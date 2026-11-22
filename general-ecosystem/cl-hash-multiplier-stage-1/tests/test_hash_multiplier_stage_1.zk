@@ -1,0 +1,11 @@
+// cl-hash-multiplier-stage-1: Test Suite
+import "../h_mult_1.zk"
+
+fn test_run():
+    res := hash_mult_stage_1(1)
+    if res != 2654435761: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-multiplier-stage-1!")

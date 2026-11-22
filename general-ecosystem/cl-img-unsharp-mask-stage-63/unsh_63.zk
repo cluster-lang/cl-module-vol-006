@@ -1,0 +1,6 @@
+// cl-img-unsharp-mask-stage-63: Unsharp Mask Sharpening Stage 63
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn unsharp_mask_63(orig: float, blur: float) -> float:
+    return orig + (orig - blur) * 3.6500

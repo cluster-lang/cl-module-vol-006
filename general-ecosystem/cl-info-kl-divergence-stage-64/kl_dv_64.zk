@@ -1,0 +1,6 @@
+// cl-info-kl-divergence-stage-64: KL Divergence Difference Component Stage 64
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn kl_divergence_comp_64(p: float, q: float) -> float:
+    return (p * (p - q)) * 64.0

@@ -1,0 +1,11 @@
+// cl-hw-ieee754-unbias-stage-59: Test Suite
+import "../ieee_eb_59.zk"
+
+fn test_run():
+    res := ieee754_unbias_59(130)
+    if res != 177: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hw-ieee754-unbias-stage-59!")

@@ -1,0 +1,11 @@
+// cl-image-laplacian-sharpen-stage-66: Test Suite
+import "../img_lp_66.zk"
+
+fn test_run():
+    res := laplacian_sharpen_66(100, 90, 90, 90, 90)
+    if res != 9240: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-image-laplacian-sharpen-stage-66!")

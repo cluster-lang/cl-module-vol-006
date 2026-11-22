@@ -1,0 +1,6 @@
+// cl-heat-newton-cooling-stage-30: Newton Law of Convective Cooling Flux Stage 30
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn newton_cooling_30(h_conv: float, t_surf: float, t_fluid: float) -> float:
+    return h_conv * (t_surf - t_fluid) * 30.0

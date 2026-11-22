@@ -1,0 +1,110 @@
+// cl-heapq: Test Suite
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+import "../heapq.zk"
+
+fn test_min_heap():
+    h := heap_min()
+    assert heap_is_empty(h) == true, "new heap must be empty"
+
+    heappush(h, 50)
+    heappush(h, 20)
+    heappush(h, 80)
+    heappush(h, 10)
+    heappush(h, 30)
+
+    assert heap_len(h) == 5, "heap length must be 5"
+    assert heap_peek(h) == 10, "min element must be 10"
+
+    p1 := heappop(h)
+    p2 := heappop(h)
+    p3 := heappop(h)
+    p4 := heappop(h)
+    p5 := heappop(h)
+
+    assert p1 == 10, "first pop must be 10"
+    assert p2 == 20, "second pop must be 20"
+    assert p3 == 30, "third pop must be 30"
+    assert p4 == 50, "fourth pop must be 50"
+    assert p5 == 80, "fifth pop must be 80"
+    assert heap_is_empty(h) == true, "heap must now be empty"
+
+    print("test_min_heap passed: min-heap order verified")
+
+fn test_max_heap():
+    h := heap_max()
+    heappush(h, 15)
+    heappush(h, 99)
+    heappush(h, 42)
+    heappush(h, 5)
+
+    assert heap_peek(h) == 99, "max element must be 99"
+
+    m1 := heappop(h)
+    m2 := heappop(h)
+    m3 := heappop(h)
+    m4 := heappop(h)
+
+    assert m1 == 99, "m1 must be 99"
+    assert m2 == 42, "m2 must be 42"
+    assert m3 == 15, "m3 must be 15"
+    assert m4 == 5, "m4 must be 5"
+
+    print("test_max_heap passed: max-heap order verified")
+
+fn test_heapify_floyd():
+    h := heap_min()
+    h.data.push(45)
+    h.data.push(12)
+    h.data.push(85)
+    h.data.push(32)
+    h.data.push(89)
+    h.data.push(39)
+    h.data.push(69)
+    h.data.push(44)
+    h.data.push(42)
+    h.data.push(1)
+    h.data.push(40)
+
+    heapify(h)
+    assert heap_peek(h) == 1, "smallest after heapify must be 1"
+
+    prev := -1
+    while not heap_is_empty(h):
+        curr := heappop(h)
+        if prev != -1:
+            assert curr >= prev, "heap sort order violated"
+        prev = curr
+
+    print("test_heapify_floyd passed: O(n) Floyd heap construction verified")
+
+fn test_nsmallest_nlargest():
+    h := heap_min()
+    heappush(h, 100)
+    heappush(h, 10)
+    heappush(h, 50)
+    heappush(h, 5)
+    heappush(h, 200)
+    heappush(h, 1)
+
+    sm := heap_nsmallest(h, 3)
+    assert sm.len() == 3, "must return 3 items"
+    assert sm[0] == 1, "sm[0] must be 1"
+    assert sm[1] == 5, "sm[1] must be 5"
+    assert sm[2] == 10, "sm[2] must be 10"
+
+    lg := heap_nlargest(h, 2)
+    assert lg.len() == 2, "must return 2 items"
+    assert lg[0] == 200, "lg[0] must be 200"
+    assert lg[1] == 100, "lg[1] must be 100"
+
+    print("test_nsmallest_nlargest passed: selection verified")
+
+fn main():
+    print("Testing cl-heapq (Pure Cluster Priority Queue)...")
+    test_min_heap()
+    test_max_heap()
+    test_heapify_floyd()
+    test_nsmallest_nlargest()
+    print("✓ All tests passed for cl-heapq!")

@@ -1,0 +1,11 @@
+// cl-graph-dijkstra-relax-stage-91: Test Suite
+import "../djk_rx_91.zk"
+
+fn test_run():
+    res := dijkstra_relax_91(10, 91, 1000)
+    if res != 101: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-dijkstra-relax-stage-91!")

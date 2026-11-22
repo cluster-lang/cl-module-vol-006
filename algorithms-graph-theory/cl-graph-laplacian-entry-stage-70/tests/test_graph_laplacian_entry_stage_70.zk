@@ -1,0 +1,11 @@
+// cl-graph-laplacian-entry-stage-70: Test Suite
+import "../lap_e_70.zk"
+
+fn test_run():
+    res := laplacian_entry_70(1)
+    if res != 8: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-laplacian-entry-stage-70!")

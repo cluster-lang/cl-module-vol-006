@@ -1,0 +1,11 @@
+// cl-graph-regular-degree-sum-stage-67: Test Suite
+import "../reg_d_67.zk"
+
+fn test_run():
+    res := regular_degree_sum_67(77)
+    if res != 308: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-regular-degree-sum-stage-67!")

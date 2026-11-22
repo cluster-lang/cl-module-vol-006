@@ -1,0 +1,11 @@
+// cl-graph-min-cut-capacity-stage-68: Test Suite
+import "../sw_cut_68.zk"
+
+fn test_run():
+    res := cut_weight_68(50, 10)
+    if res != 730: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-min-cut-capacity-stage-68!")

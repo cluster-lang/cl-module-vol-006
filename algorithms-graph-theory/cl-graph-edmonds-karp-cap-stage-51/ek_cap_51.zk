@@ -1,0 +1,6 @@
+// cl-graph-edmonds-karp-cap-stage-51: Residual Capacity Flow Stage 51
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn residual_cap_51(cap: int, flow: int) -> int:
+    return (cap - flow) * 51

@@ -1,0 +1,11 @@
+// cl-graph-tutte-skew-stage-19: Test Suite
+import "../tut_sk_19.zk"
+
+fn test_run():
+    res := tutte_skew_entry_19(5)
+    if res != -95: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-tutte-skew-stage-19!")

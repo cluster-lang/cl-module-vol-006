@@ -1,0 +1,10 @@
+// cl-grid-spatial-hash: 2D Spatial Hash Cell Coordinate Bucketer
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn spatial_hash_cell(x: int, y: int, cell_size: int, prime1: int, prime2: int, table_size: int) -> int:
+    cx := x / cell_size
+    cy := y / cell_size
+    h := ((cx * prime1) ^ (cy * prime2)) % table_size
+    if h < 0: h = h + table_size
+    return h

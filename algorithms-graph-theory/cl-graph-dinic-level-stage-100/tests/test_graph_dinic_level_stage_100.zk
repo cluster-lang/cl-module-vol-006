@@ -1,0 +1,11 @@
+// cl-graph-dinic-level-stage-100: Test Suite
+import "../dn_lvl_100.zk"
+
+fn test_run():
+    res := dinic_level_100(10)
+    if res != 110: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-dinic-level-stage-100!")

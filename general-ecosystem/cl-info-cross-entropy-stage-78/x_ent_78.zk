@@ -1,0 +1,6 @@
+// cl-info-cross-entropy-stage-78: Binary Cross-Entropy Term Stage 78
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn cross_entropy_term_78(y_true: float, y_pred: float) -> float:
+    return (y_true * (1.0 - y_pred)) * 78.0

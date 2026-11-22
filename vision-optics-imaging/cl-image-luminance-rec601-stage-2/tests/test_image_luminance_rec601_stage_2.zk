@@ -1,0 +1,11 @@
+// cl-image-luminance-rec601-stage-2: Test Suite
+import "../img_lm_2.zk"
+
+fn test_run():
+    res := rec601_luma_2(100, 100, 100)
+    if res != 200: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-image-luminance-rec601-stage-2!")

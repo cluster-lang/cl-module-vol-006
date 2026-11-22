@@ -1,0 +1,6 @@
+// cl-image-luminance-rec601-stage-99: ITU-R BT.601 Integer Luma Converter Stage 99
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn rec601_luma_99(r: int, g: int, b: int) -> int:
+    return ((299 * r + 587 * g + 114 * b) / 1000) * 99

@@ -1,0 +1,13 @@
+// cl-hft-mid-price-stage-6: Test Suite
+import "../hft_mp_6.zk"
+
+fn test_run():
+    res := mid_price_6(100.25, 100.75)
+    diff := res - 603.0000
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.005: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hft-mid-price-stage-6!")

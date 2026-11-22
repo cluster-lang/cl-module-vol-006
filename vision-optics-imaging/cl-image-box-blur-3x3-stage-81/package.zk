@@ -1,0 +1,10 @@
+// cl-image-box-blur-3x3-stage-81 Package Manifest
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+name := "cl-image-box-blur-3x3-stage-81"
+version := "0.1.0"
+description := "Image Uniform 3x3 Box Blur Stage 81"
+main := "img_bx_81.zk"
+license := "CCFL-2.0"
+author := "zk-mohammad <ZaidKhan-alamgir@proton.me>"

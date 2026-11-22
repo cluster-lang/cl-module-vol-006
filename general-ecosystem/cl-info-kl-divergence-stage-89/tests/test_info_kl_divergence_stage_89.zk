@@ -1,0 +1,13 @@
+// cl-info-kl-divergence-stage-89: Test Suite
+import "../kl_dv_89.zk"
+
+fn test_run():
+    res := kl_divergence_comp_89(0.6, 0.4)
+    diff := res - 10.6800
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.005: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-info-kl-divergence-stage-89!")

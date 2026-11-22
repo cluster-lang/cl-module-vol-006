@@ -1,0 +1,6 @@
+// cl-image-laplacian-sharpen-stage-44: Laplacian 3x3 High-Pass Sharpen Stage 44
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn laplacian_sharpen_44(c: int, u: int, d: int, l: int, r: int) -> int:
+    return (5 * c - u - d - l - r) * 44

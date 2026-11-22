@@ -1,0 +1,11 @@
+// cl-hash-pearson-stage-24: Test Suite
+import "../prs_24.zk"
+
+fn test_run():
+    res := pearson_step_24(100, 50)
+    if res != 49: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-pearson-stage-24!")

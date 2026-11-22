@@ -1,0 +1,9 @@
+// cl-hw-mux4-stage-47: 4-to-1 Multiplexer Step Stage 47
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn mux4_eval_47(d0: int, d1: int, d2: int, d3: int, sel: int) -> int:
+    if sel == 0: return d0
+    if sel == 1: return d1
+    if sel == 2: return d2
+    return d3

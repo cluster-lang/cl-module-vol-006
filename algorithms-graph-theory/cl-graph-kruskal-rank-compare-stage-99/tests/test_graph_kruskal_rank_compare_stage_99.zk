@@ -1,0 +1,11 @@
+// cl-graph-kruskal-rank-compare-stage-99: Test Suite
+import "../kru_rk_99.zk"
+
+fn test_run():
+    res := kruskal_rank_delta_99(5, 2)
+    if res != 297: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-kruskal-rank-compare-stage-99!")

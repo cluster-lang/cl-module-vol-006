@@ -1,0 +1,10 @@
+// cl-hash-fnv1a-32-step: Test Suite
+import "../bit_7.zk"
+
+fn test_7():
+    if fnv1a_32_step(2166136261, 97) != 3826002220: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_7()
+    print("✓ All tests passed for cl-hash-fnv1a-32-step!")

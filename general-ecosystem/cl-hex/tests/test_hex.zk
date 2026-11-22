@@ -1,0 +1,11 @@
+// cl-hex: Test Suite
+import "../hex.zk"
+
+fn test_hex():
+    if byte_to_hex_upper(255) != "FF": sys_exit(1)
+    if byte_to_hex_upper(10) != "0A": sys_exit(1)
+    print("test_hex passed: uppercase hex formatting verified")
+
+fn main():
+    test_hex()
+    print("✓ All tests passed for cl-hex!")

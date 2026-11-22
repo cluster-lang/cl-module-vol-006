@@ -1,0 +1,13 @@
+// cl-hft-mid-price-stage-89: Test Suite
+import "../hft_mp_89.zk"
+
+fn test_run():
+    res := mid_price_89(100.25, 100.75)
+    diff := res - 8944.5000
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.005: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hft-mid-price-stage-89!")

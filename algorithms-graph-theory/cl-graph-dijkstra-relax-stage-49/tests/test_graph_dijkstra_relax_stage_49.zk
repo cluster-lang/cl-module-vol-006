@@ -1,0 +1,11 @@
+// cl-graph-dijkstra-relax-stage-49: Test Suite
+import "../djk_rx_49.zk"
+
+fn test_run():
+    res := dijkstra_relax_49(10, 49, 1000)
+    if res != 59: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-dijkstra-relax-stage-49!")

@@ -1,0 +1,11 @@
+// cl-hw-bcd-pack-stage-22: Test Suite
+import "../bcd_pk_22.zk"
+
+fn test_run():
+    res := bcd_pack_22(9, 5)
+    if res != 131: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hw-bcd-pack-stage-22!")

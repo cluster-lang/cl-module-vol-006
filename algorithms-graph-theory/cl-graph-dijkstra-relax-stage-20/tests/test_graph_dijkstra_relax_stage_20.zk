@@ -1,0 +1,11 @@
+// cl-graph-dijkstra-relax-stage-20: Test Suite
+import "../djk_rx_20.zk"
+
+fn test_run():
+    res := dijkstra_relax_20(10, 20, 1000)
+    if res != 30: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-dijkstra-relax-stage-20!")

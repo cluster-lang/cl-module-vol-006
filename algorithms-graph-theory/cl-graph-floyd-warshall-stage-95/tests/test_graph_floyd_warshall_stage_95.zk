@@ -1,0 +1,11 @@
+// cl-graph-floyd-warshall-stage-95: Test Suite
+import "../fw_st_95.zk"
+
+fn test_run():
+    res := floyd_warshall_step_95(50, 10, 95)
+    if res != 50: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-floyd-warshall-stage-95!")

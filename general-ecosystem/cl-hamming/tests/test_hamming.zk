@@ -1,0 +1,15 @@
+// cl-hamming: Test Suite
+import "../hamming.zk"
+
+fn test_hamming():
+    if hamming_bits(1, 4) != 2:
+        print("Hamming bits mismatch!")
+        sys_exit(1)
+    if hamming_str("karolin", "kathrin") != 3:
+        print("Hamming str mismatch!")
+        sys_exit(1)
+    print("test_hamming passed: verified")
+
+fn main():
+    test_hamming()
+    print("✓ All tests passed for cl-hamming!")

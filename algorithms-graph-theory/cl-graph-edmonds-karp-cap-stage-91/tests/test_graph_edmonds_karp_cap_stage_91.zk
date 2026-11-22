@@ -1,0 +1,11 @@
+// cl-graph-edmonds-karp-cap-stage-91: Test Suite
+import "../ek_cap_91.zk"
+
+fn test_run():
+    res := residual_cap_91(100, 40)
+    if res != 5460: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-edmonds-karp-cap-stage-91!")

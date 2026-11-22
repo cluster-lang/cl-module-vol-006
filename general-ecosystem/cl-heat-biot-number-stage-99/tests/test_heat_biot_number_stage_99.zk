@@ -1,0 +1,13 @@
+// cl-heat-biot-number-stage-99: Test Suite
+import "../biot_nb_99.zk"
+
+fn test_run():
+    res := biot_number_99(50.0, 0.02, 200.0)
+    diff := res - 0.4950
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.005: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-heat-biot-number-stage-99!")

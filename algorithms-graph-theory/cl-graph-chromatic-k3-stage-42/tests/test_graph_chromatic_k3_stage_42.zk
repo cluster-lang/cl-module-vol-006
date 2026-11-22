@@ -1,0 +1,11 @@
+// cl-graph-chromatic-k3-stage-42: Test Suite
+import "../chr_k3_42.zk"
+
+fn test_run():
+    res := chromatic_k3_42(5)
+    if res != 2520: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-chromatic-k3-stage-42!")

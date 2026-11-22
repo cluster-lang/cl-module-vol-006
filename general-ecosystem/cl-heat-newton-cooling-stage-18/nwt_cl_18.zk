@@ -1,0 +1,6 @@
+// cl-heat-newton-cooling-stage-18: Newton Law of Convective Cooling Flux Stage 18
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn newton_cooling_18(h_conv: float, t_surf: float, t_fluid: float) -> float:
+    return h_conv * (t_surf - t_fluid) * 18.0

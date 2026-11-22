@@ -1,0 +1,6 @@
+// cl-hft-order-imbalance-stage-67: Level 1 Order Book Imbalance Metric Stage 67
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn order_imbalance_67(v_bid: float, v_ask: float) -> float:
+    return ((v_bid - v_ask) / (v_bid + v_ask)) * 67.0

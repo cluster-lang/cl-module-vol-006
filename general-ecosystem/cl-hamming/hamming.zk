@@ -1,0 +1,30 @@
+// cl-hamming: Pure Cluster Hamming Distance Engine
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn hamming_bits(a: int, b: int) -> int:
+    diff := a ^ b
+    count := 0
+    v := diff
+    while v > 0:
+        count = count + (v & 1)
+        v = v >> 1
+    return count
+
+fn hamming_str(s1: string, s2: string) -> int:
+    l1 := len(s1)
+    l2 := len(s2)
+    dist := 0
+    min_len := l1
+    if l2 < min_len:
+        min_len = l2
+    i := 0
+    while i < min_len:
+        if byte_at(s1, i) != byte_at(s2, i):
+            dist = dist + 1
+        i = i + 1
+    if l1 > min_len:
+        dist = dist + (l1 - min_len)
+    if l2 > min_len:
+        dist = dist + (l2 - min_len)
+    return dist

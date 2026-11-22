@@ -1,0 +1,28 @@
+// cl-hmac-sha256: Test Suite
+import "../hmac_sha256.zk"
+
+fn test_hmac():
+    key: vector[int] := []
+    i := 0
+    while i < 20:
+        key.push(11) // 0x0b
+        i = i + 1
+
+    msg := "Hi There"
+    msg_bytes: vector[int] := []
+    mi := 0
+    while mi < len(msg):
+        msg_bytes.push(byte_at(msg, mi))
+        mi = mi + 1
+
+    expected := "b0344c61d8db38535ca8afceaf0bf12b881dc200c9833da726e9376c2e32cff7"
+    got := hmac_sha256(key, msg_bytes)
+    print("HMAC-SHA256: " + got)
+    if got != expected:
+        print("HMAC mismatch! Expected: " + expected + ", Got: " + got)
+        sys_exit(1)
+    print("test_hmac passed: RFC 2202 test vector 1 verified")
+
+fn main():
+    test_hmac()
+    print("✓ All tests passed for cl-hmac-sha256!")

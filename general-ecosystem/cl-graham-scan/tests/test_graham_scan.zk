@@ -1,0 +1,13 @@
+// cl-graham-scan: Test Suite
+import "../graham.zk"
+
+fn test_graham():
+    // (0,0), (1,0), (1,1) is CCW
+    if is_ccw(0, 0, 1, 0, 1, 1) != 1: sys_exit(1)
+    // (0,0), (1,1), (1,0) is CW
+    if is_ccw(0, 0, 1, 1, 1, 0) != 0: sys_exit(1)
+    print("test_graham passed: Graham scan CCW orientation verified")
+
+fn main():
+    test_graham()
+    print("✓ All tests passed for cl-graham-scan!")

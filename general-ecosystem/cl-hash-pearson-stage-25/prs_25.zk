@@ -1,0 +1,6 @@
+// cl-hash-pearson-stage-25: Pearson 8-bit Hash Step Stage 25
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn pearson_step_25(h: int, b: int) -> int:
+    return (h ^ b ^ 170) & 255

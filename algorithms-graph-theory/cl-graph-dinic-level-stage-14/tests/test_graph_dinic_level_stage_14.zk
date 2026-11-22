@@ -1,0 +1,11 @@
+// cl-graph-dinic-level-stage-14: Test Suite
+import "../dn_lvl_14.zk"
+
+fn test_run():
+    res := dinic_level_14(10)
+    if res != 24: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-dinic-level-stage-14!")

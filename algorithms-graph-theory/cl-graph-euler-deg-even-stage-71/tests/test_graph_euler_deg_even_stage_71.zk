@@ -1,0 +1,11 @@
+// cl-graph-euler-deg-even-stage-71: Test Suite
+import "../eul_dg_71.zk"
+
+fn test_run():
+    res := is_degree_even_71(142)
+    if res != 1: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-euler-deg-even-stage-71!")

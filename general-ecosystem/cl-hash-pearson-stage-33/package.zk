@@ -1,0 +1,10 @@
+// cl-hash-pearson-stage-33 Package Manifest
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+name := "cl-hash-pearson-stage-33"
+version := "0.1.0"
+description := "Pearson 8-bit Hash Step Stage 33"
+main := "prs_33.zk"
+license := "CCFL-2.0"
+author := "zk-mohammad <ZaidKhan-alamgir@proton.me>"

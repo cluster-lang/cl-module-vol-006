@@ -1,0 +1,6 @@
+// cl-hw-ieee754-unbias-stage-72: IEEE-754 Single Precision Exponent Unbias Stage 72
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn ieee754_unbias_72(raw_exp: int) -> int:
+    return (raw_exp - 127) * 72

@@ -1,0 +1,11 @@
+// cl-graph-min-cut-capacity-stage-24: Test Suite
+import "../sw_cut_24.zk"
+
+fn test_run():
+    res := cut_weight_24(50, 10)
+    if res != 290: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-min-cut-capacity-stage-24!")

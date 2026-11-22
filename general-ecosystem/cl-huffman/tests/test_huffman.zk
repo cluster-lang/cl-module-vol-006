@@ -1,0 +1,19 @@
+// cl-huffman: Test Suite
+import "../huffman.zk"
+
+fn test_huffman():
+    s := "ABRACADABRA"
+    f := huffman_frequencies(s)
+    if f[65] != 5: sys_exit(1) // 'A' count = 5
+    if f[66] != 2: sys_exit(1) // 'B' count = 2
+    if f[82] != 2: sys_exit(1) // 'R' count = 2
+    if f[67] != 1: sys_exit(1) // 'C' count = 1
+    if f[68] != 1: sys_exit(1) // 'D' count = 1
+
+    u := huffman_unique_count(f)
+    if u != 5: sys_exit(1)
+    print("test_huffman passed: frequency calculation and character weighting verified")
+
+fn main():
+    test_huffman()
+    print("✓ All tests passed for cl-huffman!")

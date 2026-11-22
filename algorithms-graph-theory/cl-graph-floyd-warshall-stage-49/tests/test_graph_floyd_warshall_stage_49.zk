@@ -1,0 +1,11 @@
+// cl-graph-floyd-warshall-stage-49: Test Suite
+import "../fw_st_49.zk"
+
+fn test_run():
+    res := floyd_warshall_step_49(50, 10, 49)
+    if res != 50: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-floyd-warshall-stage-49!")

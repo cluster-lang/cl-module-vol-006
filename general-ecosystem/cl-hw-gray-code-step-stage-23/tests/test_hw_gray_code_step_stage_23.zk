@@ -1,0 +1,11 @@
+// cl-hw-gray-code-step-stage-23: Test Suite
+import "../gray32_23.zk"
+
+fn test_run():
+    res := gray_encode_23(1529)
+    if res != 1797: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hw-gray-code-step-stage-23!")

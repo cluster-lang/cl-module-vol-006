@@ -1,0 +1,6 @@
+// cl-graph-residual-cap-stage-17: Network Flow Residual Capacity Stage 17
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn residual_capacity_17(flow: int) -> int:
+    return 84 - flow

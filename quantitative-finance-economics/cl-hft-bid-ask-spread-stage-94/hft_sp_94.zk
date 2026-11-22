@@ -1,0 +1,6 @@
+// cl-hft-bid-ask-spread-stage-94: Bid-Ask Absolute Spread Magnitude Stage 94
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn spread_94(bid: float, ask: float) -> float:
+    return (ask - bid) * 94.0

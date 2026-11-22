@@ -1,0 +1,6 @@
+// cl-gfx-gradient-dot2d-stage-98: 2D Perlin Gradient Dot Product Stage 98
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn perlin_grad_dot2d_98(gx: float, gy: float, dx: float, dy: float) -> float:
+    return (gx*dx + gy*dy) * 98.0

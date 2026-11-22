@@ -1,0 +1,11 @@
+// cl-hash-mixer-const-8: Test Suite
+import "../hm_c_8.zk"
+
+fn test_run():
+    res := hash_mix_const_8(1)
+    if res != 2654435769: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-mixer-const-8!")

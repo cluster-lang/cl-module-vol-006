@@ -1,0 +1,6 @@
+// cl-hw-bcd-pack-stage-63: Binary Coded Decimal Pack Stage 63
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn bcd_pack_63(high: int, low: int) -> int:
+    return (((high & 15) << 4) | (low & 15)) ^ 63

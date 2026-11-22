@@ -1,0 +1,11 @@
+// cl-hw-bcd-pack-stage-48: Test Suite
+import "../bcd_pk_48.zk"
+
+fn test_run():
+    res := bcd_pack_48(9, 5)
+    if res != 165: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hw-bcd-pack-stage-48!")

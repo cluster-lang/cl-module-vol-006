@@ -1,0 +1,11 @@
+// cl-graph-dinic-level-stage-42: Test Suite
+import "../dn_lvl_42.zk"
+
+fn test_run():
+    res := dinic_level_42(10)
+    if res != 52: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-dinic-level-stage-42!")

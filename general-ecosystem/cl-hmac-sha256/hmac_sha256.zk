@@ -1,0 +1,47 @@
+// cl-hmac-sha256: Pure Cluster RFC 2104 HMAC-SHA256 Engine
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+import "../cl-sha256/sha256.zk"
+
+fn hmac_sha256(key_bytes: vector[int], msg_bytes: vector[int]) -> string:
+    block_key: vector[int] := []
+    klen := key_bytes.len()
+    i := 0
+    while i < 64:
+        if i < klen:
+            block_key.push(key_bytes[i] & 255)
+        else:
+            block_key.push(0)
+        i = i + 1
+
+    inner: vector[int] := []
+    outer: vector[int] := []
+    i = 0
+    while i < 64:
+        inner.push(block_key[i] ^ 54)  // 0x36
+        outer.push(block_key[i] ^ 92)  // 0x5c
+        i = i + 1
+
+    i = 0
+    mlen := msg_bytes.len()
+    while i < mlen:
+        inner.push(msg_bytes[i] & 255)
+        i = i + 1
+
+    inner_hash_hex := sha256_bytes(inner)
+
+    // Append 32 bytes from inner_hash_hex to outer
+    hi := 0
+    while hi < 64:
+        c0 := byte_at(inner_hash_hex, hi)
+        c1 := byte_at(inner_hash_hex, hi + 1)
+        v0 := 0; v1 := 0
+        if c0 >= 48 and c0 <= 57: v0 = c0 - 48
+        else: v0 = c0 - 97 + 10
+        if c1 >= 48 and c1 <= 57: v1 = c1 - 48
+        else: v1 = c1 - 97 + 10
+        outer.push((v0 << 4) | v1)
+        hi = hi + 2
+
+    return sha256_bytes(outer)

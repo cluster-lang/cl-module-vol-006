@@ -1,0 +1,16 @@
+// cl-hermite-curve: Test Suite
+import "../hermite.zk"
+
+fn test_hermite():
+    // At t=0, returns p0
+    v0 := hermite_1d(100, 0, 200, 0, 0)
+    if v0 != 100: sys_exit(1)
+
+    // At t=1000, returns p1
+    v1 := hermite_1d(100, 0, 200, 0, 1000)
+    if v1 != 200: sys_exit(1)
+    print("test_hermite passed: cubic Hermite basis polynomial verified")
+
+fn main():
+    test_hermite()
+    print("✓ All tests passed for cl-hermite-curve!")

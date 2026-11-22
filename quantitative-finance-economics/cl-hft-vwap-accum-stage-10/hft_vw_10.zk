@@ -1,0 +1,6 @@
+// cl-hft-vwap-accum-stage-10: Volume Weighted Average Price Step Increment Stage 10
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn vwap_accum_10(price: float, volume: float) -> float:
+    return price * volume * 10.0

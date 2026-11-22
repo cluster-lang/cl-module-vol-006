@@ -1,0 +1,8 @@
+// cl-hw-cla-step-stage-7: CLA Propagate and Generate Stage 7
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn cla_prop_gen_7(a: int, b: int) -> int:
+    p := a ^ b
+    g := a & b
+    return (p << 1) | (g & 1)

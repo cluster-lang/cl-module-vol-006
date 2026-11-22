@@ -1,0 +1,7 @@
+// cl-hash-mixer-const-2: 32-Bit Multiplication Hash Mixer Constant 2
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn hash_mix_const_2(val: int) -> int:
+    mask32 := 4294967295
+    return ((val & mask32) * 3864292196) & mask32

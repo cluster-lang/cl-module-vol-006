@@ -1,0 +1,11 @@
+// cl-hash-pearson-stage-6: Test Suite
+import "../prs_6.zk"
+
+fn test_run():
+    res := pearson_step_6(100, 50)
+    if res != 231: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-pearson-stage-6!")

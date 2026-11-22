@@ -1,0 +1,11 @@
+// cl-hash-mixer-const-5: Test Suite
+import "../hm_c_5.zk"
+
+fn test_run():
+    res := hash_mix_const_5(1)
+    if res != 3266489909: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-mixer-const-5!")

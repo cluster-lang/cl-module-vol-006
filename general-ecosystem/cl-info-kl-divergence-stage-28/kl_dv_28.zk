@@ -1,0 +1,6 @@
+// cl-info-kl-divergence-stage-28: KL Divergence Difference Component Stage 28
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn kl_divergence_comp_28(p: float, q: float) -> float:
+    return (p * (p - q)) * 28.0

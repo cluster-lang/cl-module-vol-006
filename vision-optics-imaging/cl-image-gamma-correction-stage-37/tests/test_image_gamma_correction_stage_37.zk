@@ -1,0 +1,13 @@
+// cl-image-gamma-correction-stage-37: Test Suite
+import "../img_gm_37.zk"
+
+fn test_run():
+    res := gamma_correct_37(0.5)
+    diff := res - 2358.7500
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.005: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-image-gamma-correction-stage-37!")

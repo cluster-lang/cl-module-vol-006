@@ -1,0 +1,7 @@
+// cl-graph-close-centrality-stage-32: Closeness Centrality Inverse Distance Stage 32
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn closeness_centrality_32(dist_sum: float) -> float:
+    if dist_sum <= 0.001: return 0.0
+    return (1.0 / dist_sum) * 32.0

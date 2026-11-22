@@ -1,0 +1,11 @@
+// cl-graph-dijkstra-relax-stage-46: Test Suite
+import "../djk_rx_46.zk"
+
+fn test_run():
+    res := dijkstra_relax_46(10, 46, 1000)
+    if res != 56: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-dijkstra-relax-stage-46!")

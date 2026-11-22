@@ -1,0 +1,13 @@
+// cl-hft-vwap-accum-stage-25: Test Suite
+import "../hft_vw_25.zk"
+
+fn test_run():
+    res := vwap_accum_25(50.0, 20.0)
+    diff := res - 25000.0000
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.005: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hft-vwap-accum-stage-25!")

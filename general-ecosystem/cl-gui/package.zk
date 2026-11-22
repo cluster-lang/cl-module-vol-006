@@ -1,0 +1,9 @@
+name: "cl-gui"
+version: "0.1.0"
+description: "GUI toolkit (FLTK-backed)"
+license: "MIT-Conditional"
+author: "Cluster Authors"
+dependencies: []
+cpp_requires:
+  - "fltk"
+EOP

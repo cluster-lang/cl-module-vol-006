@@ -1,0 +1,6 @@
+// cl-graph-residual-cap-stage-93: Network Flow Residual Capacity Stage 93
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn residual_capacity_93(flow: int) -> int:
+    return 236 - flow

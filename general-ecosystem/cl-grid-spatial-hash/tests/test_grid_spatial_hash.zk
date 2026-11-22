@@ -1,0 +1,12 @@
+// cl-grid-spatial-hash: Test Suite
+import "../sp_hash.zk"
+
+fn test_sp_hash():
+    h1 := spatial_hash_cell(15, 25, 10, 73856093, 19349663, 1000)
+    h2 := spatial_hash_cell(19, 29, 10, 73856093, 19349663, 1000)
+    if h1 != h2: sys_exit(1) // both are cell (1, 2)
+    print("test_sp_hash passed: same cell coordinates hash to identical bucket")
+
+fn main():
+    test_sp_hash()
+    print("✓ All tests passed for cl-grid-spatial-hash!")

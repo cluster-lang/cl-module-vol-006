@@ -1,0 +1,11 @@
+// cl-graph-residual-cap-stage-40: Test Suite
+import "../res_cp_40.zk"
+
+fn test_run():
+    res := residual_capacity_40(20)
+    if res != 110: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-graph-residual-cap-stage-40!")

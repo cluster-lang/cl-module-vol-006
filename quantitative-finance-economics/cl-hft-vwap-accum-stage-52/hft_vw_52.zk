@@ -1,0 +1,6 @@
+// cl-hft-vwap-accum-stage-52: Volume Weighted Average Price Step Increment Stage 52
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn vwap_accum_52(price: float, volume: float) -> float:
+    return price * volume * 52.0

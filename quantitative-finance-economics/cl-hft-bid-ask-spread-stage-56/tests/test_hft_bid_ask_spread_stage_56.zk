@@ -1,0 +1,13 @@
+// cl-hft-bid-ask-spread-stage-56: Test Suite
+import "../hft_sp_56.zk"
+
+fn test_run():
+    res := spread_56(100.20, 100.50)
+    diff := res - 16.8000
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.005: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hft-bid-ask-spread-stage-56!")

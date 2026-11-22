@@ -1,0 +1,11 @@
+// cl-image-laplacian-sharpen-stage-15: Test Suite
+import "../img_lp_15.zk"
+
+fn test_run():
+    res := laplacian_sharpen_15(100, 90, 90, 90, 90)
+    if res != 2100: sys_exit(1)
+    print("test passed")
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-image-laplacian-sharpen-stage-15!")
